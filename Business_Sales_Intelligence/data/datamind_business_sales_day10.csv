@@ -1,0 +1,17 @@
+
+Date,Order_ID,Product,Category,Quantity,Unit_Price,Region,Payment_Mode,Salesperson
+2026-01-05,ORD001,Laptop,Electronics,2,45000,West,UPI,Amit
+2026-01-08,ORD002,Mouse,Accessories,5,500,North,Cash,Priya
+2026-01-12,ORD003,Keyboard,Accessories,3,1200,South,Card,Rahul
+2026-01-18,ORD004,Monitor,Electronics,2,8000,East,UPI,Neha
+2026-02-03,ORD005,Laptop,Electronics,1,45000,North,Card,Amit
+2026-02-09,ORD006,Headphones,Accessories,4,2500,West,UPI,Priya
+2026-02-14,ORD007,Monitor,Electronics,3,8000,South,Cash,Rahul
+2026-02-20,ORD008,Mouse,Accessories,8,500,East,UPI,Neha
+2026-03-02,ORD009,Keyboard,Accessories,6,1200,North,Card,Amit
+2026-03-07,ORD010,Laptop,Electronics,2,45000,West,UPI,Priya
+2026-03-13,ORD011,Headphones,Accessories,3,2500,South,Cash,Rahul
+2026-03-19,ORD012,Monitor,Electronics,1,8000,East,Card,Neha
+2026-04-04,ORD013,Mouse,Accessories,10,500,West,UPI,Amit
+2026-04-11,ORD014,Laptop,Electronics,1,45000,South,Card,Priya
+2026-04-17,ORD015,Keyboard,Accessories,4,1200,North,Cash,Rahul
