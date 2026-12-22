@@ -1,5 +1,4 @@
-from src.sales_analysis import classify_sales, calculate_sales_summary
-
+from sales_analysis import classify_sales, calculate_sales_summary
 sales = [
     {"customer": "C101", "amount": 2500},
     {"customer": "C102", "amount": 800},
